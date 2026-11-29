@@ -717,6 +717,7 @@ These are just leetcode submissions for organizing DSA solutions
 | [0547-number-of-provinces](https://github.com/GaurishBudhiraja/Leetcode/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/GaurishBudhiraja/Leetcode/tree/master/0695-max-area-of-island) |
 | [1267-count-servers-that-communicate](https://github.com/GaurishBudhiraja/Leetcode/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/GaurishBudhiraja/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
 | ------- |
@@ -725,6 +726,7 @@ These are just leetcode submissions for organizing DSA solutions
 | [0547-number-of-provinces](https://github.com/GaurishBudhiraja/Leetcode/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/GaurishBudhiraja/Leetcode/tree/master/0841-keys-and-rooms) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/GaurishBudhiraja/Leetcode/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [2076-process-restricted-friend-requests](https://github.com/GaurishBudhiraja/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Topological Sort
 |  |
 | ------- |
